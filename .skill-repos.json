@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "医护人员与医学生需要整理生成病历分析总结、临床案例报告、护理总结、工作总结、教学查房等汇报PPT或总结文档，以及医学教师需要完整医学教案、课程教学设计或病例教学准备材料时使用。常规临床诊疗决策用 SeaWork-clinical-decision-support；仅需主题文献调研与文献汇报用 SeaWork-medical-literature-search。"
+}
